@@ -14,25 +14,58 @@
         <div class="hero-student">
           <ul class="hero-student-list">
             <li>
-              <img
-                class="hero-student-img"
-                src="./img/jpeg/hero/stud1-mob.jpg"
-                alt="student-photo"
-              />
+              <picture>
+                <source
+                  srcset="
+                    ./img/jpeg/hero/stud1-tablet-1.jpg 1x,
+                    ./img/jpeg/hero/stud1-tablet.jpg   2x
+                  "
+                  media="(min-width:768px)"
+                />
+                <img
+                  class="hero-student-img"
+                  src="./img/jpeg/hero/stud1-mob.jpg"
+                  alt=""
+                  width="44"
+                  height="44"
+                />
+              </picture>
             </li>
             <li>
-              <img
-                class="hero-student-img"
-                src="./img/jpeg/hero/stud2-mob.jpg"
-                alt="student-photo"
-              />
+              <picture>
+                <source
+                  srcset="
+                    ./img/jpeg/hero/stud2-tablet-1.jpg 1x,
+                    ./img/jpeg/hero/stud2-tablet.jpg   2x
+                  "
+                  media="(min-width:768px)"
+                />
+                <img
+                  class="hero-student-img"
+                  src="./img/jpeg/hero/stud2-mob.jpg"
+                  alt=""
+                  width="44"
+                  height="44"
+                />
+              </picture>
             </li>
             <li>
-              <img
-                class="hero-student-img"
-                src="./img/jpeg/hero/stud3-mob.jpg"
-                alt="student-photo"
-              />
+              <picture>
+                <source
+                  srcset="
+                    ./img/jpeg/hero/stud3-tablet-1.jpg 1x,
+                    ./img/jpeg/hero/stud3-tablet.jpg   2x
+                  "
+                  media="(min-width:768px)"
+                />
+                <img
+                  class="hero-student-img"
+                  src="./img/jpeg/hero/stud3-mob.jpg"
+                  alt=""
+                  width="44"
+                  height="44"
+                />
+              </picture>
             </li>
           </ul>
           <div class="hero-happy-student">
@@ -59,26 +92,26 @@
     <picture>
       <source
         srcset="
-          ./img/jpeg/hero/hero-desktop@2x.png 2x,
-          /img/jpeg/hero/hero-desktop.png     1x
+          ./img/jpeg/hero/hero-desktop.png    1x,
+          ./img/jpeg/hero/hero-desktop@2x.png 2x
         "
         media="(min-width:1280px)"
       />
       <source
         srcset="
-          ./img/jpeg/hero/hero-tablet@2x.png 2x,
-          ./img/jpeg/hero/hero-tablet.png    1x
+          ./img/jpeg/hero/hero-tablet.png    1x,
+          ./img/jpeg/hero/hero-tablet@2x.png 2x
         "
         media="(min-width:768px)"
       />
       <img
-        srcset="./img/jpeg/hero/hero-mob@2x.png 2x"
-        src="./img/jpeg/hero/hero-mob.png"
-        alt="camera"
-        width="259px"
-        height="314px"
         class="hero-img"
-        loading="lazy"
+        src="./img/jpeg/hero/hero-mob.png"
+        srcset="./img/jpeg/hero/hero-mob@2x.png 2x"
+        alt="Photographer holding a camera"
+        width="259"
+        height="314"
+        fetchpriority="high"
       />
     </picture>
   </div>

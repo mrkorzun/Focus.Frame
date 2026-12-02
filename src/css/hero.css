@@ -3,52 +3,51 @@
 .hero-section {
   position: relative;
   z-index: 1;
-
-  background-color: #1d1d1d;
-  border-radius: 30px;
-
-  margin-top: 20px;
+  margin-top: 15px;
   margin-bottom: 85px;
   padding: 40px 20px 0;
+  background-color: var(--surface);
+  border-radius: 30px;
 
   @media only screen and (min-width: 768px) {
-    padding: 64px 32px 0;
+    margin-top: 40px;
     margin-bottom: 100px;
-    
+    padding: 64px 32px 0;
   }
 
   @media only screen and (min-width: 1280px) {
     display: flex;
     justify-content: space-between;
-    padding: 80px 50px 0;
+    margin-top: 80px;
     margin-bottom: 150px;
+    padding: 80px 50px 0;
   }
 
   @media only screen and (min-width: 1440px) {
-    padding: 80px 100px 0 50px;
+    padding-right: 100px;
   }
 }
 
 .hero-title {
-  max-width: 290px;
+  max-width: 295px;
   margin-bottom: 20px;
 
   font-weight: 500;
   font-size: 40px;
-  line-height: 1.1;
+  line-height: 44px;
   letter-spacing: -0.04em;
 
   @media only screen and (min-width: 768px) {
-    max-width: 490px;
-    font-weight: 500;
-    font-size: 60px;
+    max-width: 517px;
 
-    line-height: 1.1;
-    letter-spacing: -0.04em;
+    font-size: 60px;
+    line-height: 64px;
   }
 
   @media only screen and (min-width: 1280px) {
+    max-width: 563px;
     font-size: 64px;
+    line-height: 68px;
   }
 }
 
@@ -59,11 +58,15 @@
 }
 
 .hero-text {
-  max-width: 290px;
+  max-width: 295px;
   margin-bottom: 40px;
+  line-height: 18px;
 
-    @media only screen and (min-width: 1280px) {
-    max-width: 392px;
+  @media only screen and (min-width: 768px) {
+    max-width: 418px;
+  }
+
+  @media only screen and (min-width: 1280px) {
     margin-bottom: 136px;
   }
 }
@@ -72,34 +75,47 @@
 
 .hero-content-section {
   display: flex;
+  align-items: flex-start;
   margin-bottom: 31px;
+  gap: 40px;
+
+  letter-spacing: -0.04em;
+
   @media only screen and (min-width: 768px) {
     margin-bottom: 40px;
   }
 }
 
 .hero-student {
-      @media only screen and (min-width: 768px) {
+  @media only screen and (min-width: 768px) {
     display: flex;
+    align-items: center;
+    gap: 12px;
   }
 }
 
 .hero-student-list {
   display: flex;
-  position: relative;
-
   margin-bottom: 4px;
-  margin-right: 24px;
+  @media only screen and (min-width: 768px) {
+    margin-bottom: 0;
+  }
+}
+
+.hero-student-list li {
+  position: relative;
+}
+
+.hero-student-list li + li {
+  margin-left: -12px;
 }
 
 .hero-student-list li:nth-child(1) {
   z-index: 3;
 }
+
 .hero-student-list li:nth-child(2) {
   z-index: 2;
-}
-.hero-student-list li:nth-child(3) {
-  z-index: 1;
 }
 
 .hero-student-img {
@@ -109,31 +125,42 @@
   border-radius: 50%;
   object-fit: cover;
 
-  outline: 2px solid #1d1d1d;
-}
+  background-color: #e0e0e0;
+  border: 2px solid var(--surface);
 
-.hero-student-list li {
-  margin-right: -12px; /* поиграй с этим значением */
+  @media only screen and (min-width: 768px) {
+    width: 54px;
+    height: 54px;
+    border-width: 3px;
+  }
 }
 
 /* === HAPPY STUDENT === */
-
-.hero-student {
-  margin-right: 40px;
-}
 
 .hero-happy-student {
   display: flex;
   align-items: center;
   gap: 4px;
+  line-height: 18px;
+
+  @media only screen and (min-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 16px;
+    line-height: 20px;
+  }
 }
 
 .hero-happy-student-text {
   max-width: 67px;
+
+  @media only screen and (min-width: 768px) {
+    max-width: 82px;
+  }
 }
 
 .hero-happy-student-svg {
-  margin-top: 3px;
   fill: var(--white);
 }
 
@@ -141,186 +168,64 @@
 
 .hero-reviews-section {
   display: flex;
-  justify-content: center;
+  align-items: center;
+  gap: 12px;
 }
 
 .hero-reviews-star {
   display: flex;
   justify-content: center;
   align-items: center;
-
   width: 44px;
   height: 44px;
-
-  margin-right: 12px;
-
   border-radius: 50%;
   background-color: var(--brown);
+
+  @media only screen and (min-width: 768px) {
+    width: 50px;
+    height: 50px;
+  }
 }
 
 .hero-reviews-star-svg {
   fill: transparent;
-  stroke: #1d1d1d;
+  stroke: var(--surface);
   stroke-width: 2px;
 }
 
 .hero-reviews-content {
   display: flex;
   flex-direction: column;
+  gap: 4px;
+  line-height: 18px;
+
+  @media only screen and (min-width: 768px) {
+    gap: 8px;
+    font-size: 16px;
+    line-height: 20px;
+  }
 }
 
 .hero-reviews-text {
-  margin: 4px 0;
-  letter-spacing: -0.04em;
   color: rgba(255, 255, 255, 0.5);
 }
 
 .hero-reviews-text-numbers {
   font-weight: 500;
   font-size: 16px;
-
-  line-height: 1.1;
-  letter-spacing: -0.04em;
 }
 
 .hero-img {
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
 
   @media only screen and (min-width: 768px) {
     width: 393px;
     height: 434px;
-    margin-top: auto;
   }
 
-   @media only screen and (min-width: 1280px) {
+  @media only screen and (min-width: 1280px) {
     width: 397px;
     height: 520px;
     margin: 0;
   }
 }
-
-/* === BACKGROUND LINES === */
-.hero::after {
-  content: '';
-  position: fixed;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 1152px; /* 288px * 4 */
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-
-  background-image:
-    /* 5 вертикальных пунктирных линий */
-    repeating-linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    /* 5 горизонтальных пунктирных линий */
-    repeating-linear-gradient(
-        to right,
-        rgba(255, 255, 255, 0.2) 0,
-        rgba(255, 255, 255, 0.2) 6px,
-        transparent 6px,
-        transparent 12px
-      ),
-    repeating-linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    ),
-    repeating-linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.2) 0,
-      rgba(255, 255, 255, 0.2) 6px,
-      transparent 6px,
-      transparent 12px
-    );
-
-  background-size:
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    12px 1px,
-    12px 1px,
-    12px 1px,
-    12px 1px,
-    12px 1px;
-
-  background-position:
-    0 0,
-    88px 0,
-    476px 0,
-    578px 0,
-    678px 0,
-    /* вертикальные */ 
-    0 0,
-    0 125px,
-    0 325px,
-    0 515px,
-    0 710px,
-    0 910px; /* горизонтальные */
-
-  background-repeat:
-    repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, repeat-x, repeat-x,
-    repeat-x, repeat-x, repeat-x;
-}
-
