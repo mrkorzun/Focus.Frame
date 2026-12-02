@@ -1,39 +1,43 @@
-.header {
+html {
+  scroll-padding-top: 80px; /* чтобы шапка не закрывала якоря */
+}
+
+.page-header {
   position: sticky;
   top: 0;
   z-index: 100;
+  background-color: var(--black);
+}
 
+.header {
+  display: flex;
+  gap: 14px;
   padding-top: 20px;
 
-  display: flex;
-  justify-content: space-between;
-
-  background-color: var(--black);
-
-  @media only screen and (min-width: 768px) {
-    gap: 14px;
-  }
-
-  @media only screen and (min-width: 1440px) {
+  @media only screen and (min-width: 1280px) {
     gap: 20px;
   }
 }
+
 .menu {
+  flex: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
-
-  padding: 15px 20px;
-
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 8px 20px; /* высота 50 на мобильном */
+  border: 1px solid var(--border);
   border-radius: 12px;
 
   @media only screen and (min-width: 1280px) {
     justify-content: flex-start;
-    padding-right: 50px;
-    padding-left: 50px;
+    padding: 8px 50px;
   }
+}
+
+.burger-btn {
+  padding: 0;
+  border: 0;
+  background: none;
 }
 
 .camera-btn-svg {
@@ -42,9 +46,17 @@
   transition: fill 250ms linear;
 }
 
-.camera-btn-svg:hover,
-.camera-btn-svg:focus {
-  fill: #BEA69E;
+.camera-btn-link {
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.camera-btn-link:hover .camera-btn-svg,
+.camera-btn-link:focus-visible .camera-btn-svg {
+  fill: var(--brown);
 }
 
 .burger-btn-svg {
@@ -72,7 +84,7 @@
   align-items: center;
   width: 32px;
   height: 32px;
-  background-color: #1d1d1d;
+  background-color: var(--surface);
   border-radius: 100%;
 
   @media only screen and (min-width: 768px) {
@@ -87,7 +99,7 @@
 }
 
 .camera-btn-link,
-.burger-btn-link {
+.burger-btn {
   display: flex;
 }
 
@@ -113,11 +125,15 @@
 
 .nav-item {
   text-transform: uppercase;
+  letter-spacing: normal;
+}
+
+.nav-link {
   transition: color 250ms linear;
 }
 
-.nav-item:hover,
-.nav-item:focus {
+.nav-link:hover,
+.nav-link:focus-visible {
   color: var(--brown);
 }
 
@@ -126,6 +142,8 @@
 
   @media only screen and (min-width: 768px) {
     display: flex;
+    flex-shrink: 0;
+
     justify-content: center;
     align-items: center;
 
@@ -135,14 +153,16 @@
     font-weight: 700;
     font-size: 18px;
     line-height: 1.6;
+    letter-spacing: normal;
     text-transform: uppercase;
 
     color: var(--black);
     border-radius: 12px;
     background-color: var(--white);
 
-    transition: background-color 250ms linear,
-                color 250ms linear;
+    transition:
+      background-color 250ms linear,
+      color 250ms linear;
   }
 
   @media only screen and (min-width: 1280px) {
@@ -151,9 +171,7 @@
 }
 
 .signup-btn:hover,
-.signup-btn:focus {
-  font-size: 18px;
-  line-height: 1.3;
+.signup-btn:focus-visible {
   color: var(--brown);
-  background-color: #1d1d1d;
+  background-color: var(--surface);
 }
