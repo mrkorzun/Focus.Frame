@@ -8,11 +8,6 @@
   border: 0;
   color: var(--black);
   background-color: var(--brown);
-  translate: 100% 0;
-  transition:
-    translate 300ms ease,
-    display 300ms allow-discrete,
-    overlay 300ms allow-discrete;
 
   @media only screen and (min-width: 768px) {
     width: 480px;
@@ -20,12 +15,12 @@
 }
 
 .mobile-menu[open] {
-  translate: 0 0;
+  animation: menu-slide-in 300ms ease;
 }
 
-@starting-style {
-  .mobile-menu[open] {
-    translate: 100% 0;
+@keyframes menu-slide-in {
+  from {
+    transform: translateX(100%);
   }
 }
 

@@ -1,167 +1,116 @@
-body::before {
-  --dash-v: linear-gradient(var(--border) 50%, transparent 50%);
-  --dash-h: linear-gradient(90deg, var(--border) 50%, transparent 50%);
+/* Пунктирная сетка из макета: за Header + Hero и в футере */
 
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: -1;
-  width: 100%;
-  height: 947px;
-  pointer-events: none;
+.hero-wrapper {
+  display: flow-root; /* нижний отступ hero входит в фон */
+  padding-top: 70px; /* место под фиксированную шапку */
+}
 
-  background-image:
-    var(--dash-v), var(--dash-v), var(--dash-v), var(--dash-v), var(--dash-v),
-    var(--dash-h), var(--dash-h), var(--dash-h), var(--dash-h), var(--dash-h);
-  background-size:
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    12px 1px,
-    12px 1px,
-    12px 1px,
-    12px 1px,
-    12px 1px;
-  background-repeat:
-    repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, repeat-x, repeat-x,
-    repeat-x, repeat-x, repeat-x;
-  background-position:
-    -3% 0,
-    23.5% 0,
-    50% 0,
-    76.5% 0,
-    103% 0,
-    0 116px,
-    0 308px,
-    0 500px,
-    0 693px,
-    0 885px;
-
-  @media only screen and (min-width: 768px) {
-    height: 1120px;
-    background-position:
-      10% 0,
-      30% 0,
-      50% 0,
-      70% 0,
-      90% 0,
-      0 137px,
-      0 364px,
-      0 592px,
-      0 819px,
-      0 1047px;
-  }
-
-  @media only screen and (min-width: 1280px) {
-    height: 910px;
-    background-position:
-      10% 0,
-      30% 0,
-      50% 0,
-      70% 0,
-      90% 0,
-      0 111px,
-      0 296px,
-      0 481px,
-      0 666px,
-      0 850px;
+@media only screen and (min-width: 768px) {
+  .hero-wrapper {
+    padding-top: 80px;
   }
 }
 
-body::before,
-.footer::before {
-  --dash-v: linear-gradient(var(--border) 50%, transparent 50%);
-  --dash-h: linear-gradient(90deg, var(--border) 50%, transparent 50%);
-  --x1: -3%;
-  --x2: 23.5%;
-  --x3: 50%;
-  --x4: 76.5%;
-  --x5: 103%;
+.hero-wrapper {
+  background-position: center top;
+  background-repeat: repeat-x;
+  background-image: url('../img/grid/grid-mob.png');
+  background-size: 499px 947px;
+}
 
-  content: '';
-  position: absolute;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    var(--dash-v), var(--dash-v), var(--dash-v), var(--dash-v), var(--dash-v),
-    var(--dash-h), var(--dash-h), var(--dash-h), var(--dash-h), var(--dash-h);
-  background-size:
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    1px 12px,
-    12px 1px,
-    12px 1px,
-    12px 1px,
-    12px 1px,
-    12px 1px;
-  background-repeat:
-    repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, repeat-x, repeat-x,
-    repeat-x, repeat-x, repeat-x;
-  background-position:
-    var(--x1) 0,
-    var(--x2) 0,
-    var(--x3) 0,
-    var(--x4) 0,
-    var(--x5) 0,
-    0 var(--y1),
-    0 var(--y2),
-    0 var(--y3),
-    0 var(--y4),
-    0 var(--y5);
-
-  @media only screen and (min-width: 768px) {
-    --x1: 10%;
-    --x2: 30%;
-    --x3: 50%;
-    --x4: 70%;
-    --x5: 90%;
+@media only screen and (min-resolution: 144dpi) {
+  .hero-wrapper {
+    background-image: url('../img/grid/grid-mob@2x.png');
   }
 }
 
-body::before {
-  --y1: 116px;
-  --y2: 308px;
-  --y3: 500px;
-  --y4: 693px;
-  --y5: 885px;
-
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 947px;
-
-  @media only screen and (min-width: 768px) {
-    --y1: 137px;
-    --y2: 364px;
-    --y3: 592px;
-    --y4: 819px;
-    --y5: 1047px;
-
-    height: 1120px;
-  }
-
-  @media only screen and (min-width: 1280px) {
-    --y1: 111px;
-    --y2: 296px;
-    --y3: 481px;
-    --y4: 666px;
-    --y5: 850px;
-
-    height: 910px;
+@media only screen and (min-width: 768px) {
+  .hero-wrapper {
+    background-image: url('../img/grid/grid-tablet.png');
+    background-size: 768px 1120px;
   }
 }
 
-.footer::before {
-  --y1: 107px;
-  --y2: 286px;
-  --y3: 465px;
-  --y4: 644px;
-  --y5: 822px;
+@media only screen and (min-width: 768px) and (min-resolution: 144dpi) {
+  .hero-wrapper {
+    background-image: url('../img/grid/grid-tablet@2x.png');
+  }
+}
 
-  inset: 0;
+@media only screen and (min-width: 1280px) {
+  .hero-wrapper {
+    background-image: url('../img/grid/grid-laptop.png');
+    background-size: 1280px 909px;
+  }
+}
+
+@media only screen and (min-width: 1280px) and (min-resolution: 144dpi) {
+  .hero-wrapper {
+    background-image: url('../img/grid/grid-laptop@2x.png');
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .hero-wrapper {
+    background-image: url('../img/grid/grid-desk.png');
+    background-size: 1440px 910px;
+  }
+}
+
+@media only screen and (min-width: 1440px) and (min-resolution: 144dpi) {
+  .hero-wrapper {
+    background-image: url('../img/grid/grid-desk@2x.png');
+  }
+}
+
+.footer {
+  background-position: center top;
+  background-repeat: repeat-x;
+  background-image: url('../img/grid/footer-mob.png');
+  background-size: 499px 535px;
+}
+
+@media only screen and (min-resolution: 144dpi) {
+  .footer {
+    background-image: url('../img/grid/footer-mob@2x.png');
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .footer {
+    background-image: url('../img/grid/footer-tablet.png');
+    background-size: 768px 331px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (min-resolution: 144dpi) {
+  .footer {
+    background-image: url('../img/grid/footer-tablet@2x.png');
+  }
+}
+
+@media only screen and (min-width: 1280px) {
+  .footer {
+    background-image: url('../img/grid/footer-laptop.png');
+    background-size: 1280px 331px;
+  }
+}
+
+@media only screen and (min-width: 1280px) and (min-resolution: 144dpi) {
+  .footer {
+    background-image: url('../img/grid/footer-laptop@2x.png');
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .footer {
+    background-image: url('../img/grid/footer-desk.png');
+    background-size: 1440px 331px;
+  }
+}
+
+@media only screen and (min-width: 1440px) and (min-resolution: 144dpi) {
+  .footer {
+    background-image: url('../img/grid/footer-desk@2x.png');
+  }
 }

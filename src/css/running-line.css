@@ -17,6 +17,7 @@
 
 .running-track {
   display: flex;
+  font-weight: 400;
   width: max-content;
   animation: running-line 15s linear infinite;
 

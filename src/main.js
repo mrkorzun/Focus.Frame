@@ -24,3 +24,11 @@ menu.addEventListener('close', () => {
 window.matchMedia('(min-width: 1280px)').addEventListener('change', event => {
   if (event.matches) menu.close();
 });
+
+const header = document.querySelector('.page-header');
+const toggleHeaderBackground = () => {
+  header.classList.toggle('is-scrolled', window.scrollY > 0);
+};
+
+window.addEventListener('scroll', toggleHeaderBackground, { passive: true });
+toggleHeaderBackground();

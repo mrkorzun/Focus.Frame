@@ -3,9 +3,15 @@ html {
 }
 
 .page-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
   z-index: 100;
+  width: 100%;
+}
+
+/* фон появляется только при прокрутке, чтобы вверху была видна сетка */
+.page-header.is-scrolled {
   background-color: var(--black);
 }
 
@@ -27,6 +33,7 @@ html {
   padding: 8px 20px; /* высота 50 на мобильном */
   border: 1px solid var(--border);
   border-radius: 12px;
+  background-color: var(--black);
 
   @media only screen and (min-width: 1280px) {
     justify-content: flex-start;
