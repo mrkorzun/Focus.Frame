@@ -1,0 +1,85 @@
+.mentors {
+  margin-bottom: 80px;
+
+  @media only screen and (min-width: 768px) {
+    margin-bottom: 100px;
+  }
+
+  @media only screen and (min-width: 1280px) {
+    margin-bottom: 150px;
+  }
+}
+
+.mentors-title {
+  margin-bottom: 40px;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: -0.04em;
+
+  @media only screen and (min-width: 768px) {
+    margin-bottom: 50px;
+    font-size: 48px;
+    line-height: 54px;
+  }
+}
+
+.mentors-accent {
+  color: var(--brown);
+}
+
+.mentors-list {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 194px;
+  gap: 40px;
+
+  @media only screen and (min-width: 768px) {
+    grid-template-columns: repeat(2, 194px);
+    gap: 93px 100px;
+  }
+
+  @media only screen and (min-width: 1280px) {
+    grid-template-columns: repeat(4, 194px);
+  }
+}
+
+.mentor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.mentor-photo {
+  width: 180px;
+  height: 180px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  object-fit: cover;
+}
+
+.mentor-name {
+  margin-bottom: 4px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: normal;
+
+  @media only screen and (min-width: 768px) {
+    font-size: 28px;
+    line-height: 32px;
+  }
+}
+
+.mentor-experience {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(255, 255, 255, 0.5);
+
+  @media only screen and (min-width: 768px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
