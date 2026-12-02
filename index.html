@@ -12,54 +12,62 @@
       rel="stylesheet"
     />
     <script type="module" crossorigin src="/Focus.Frame/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/Focus.Frame/assets/index-47q46DVh.css">
+    <link rel="stylesheet" crossorigin href="/Focus.Frame/assets/index-DRcZJYl8.css">
   </head>
   <body>
-    <header class="container">
-  <div class="header">
-  <div class="menu">
-    <a class="logo" href="/index.html" aria-label="Site logo">
-      <svg class="nav-logo-icon" width="127" height="20">
-        <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#logo"></use>
-      </svg>
-    </a>
-    <nav class="nav">
-      <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link" href="#about">About us</a>
+    <header class="page-header">
+  <div class="container header">
+    <div class="menu">
+      <a class="logo" href="./" aria-label="Focus.Frame, home">
+        <svg class="nav-logo-icon" width="127" height="20">
+          <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#logo"></use>
+        </svg>
+      </a>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#courses">Our courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#mentors">Our mentors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#reviews">Reviews</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contacts">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+
+      <ul class="header-btns">
+        <li class="header-camera-btns-item">
+          <a class="camera-btn-link" href="#" aria-label="Camera">
+            <svg class="camera-btn-svg" width="16" height="16">
+              <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#camera"></use>
+            </svg>
+          </a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#courses">Our courses</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#mentors">Our mentors</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#reviews">Reviews</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#contacts">contacts</a>
+        <li class="header-burger-btns-item">
+          <button
+            class="burger-btn"
+            type="button"
+            aria-label="Open menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+          >
+            <svg class="burger-btn-svg" width="32" height="22">
+              <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#burger"></use>
+            </svg>
+          </button>
         </li>
       </ul>
-    </nav>
-    <ul class="header-btns">
-      <li class="header-camera-btns-item">
-        <a class="camera-btn-link" href="#">
-          <svg class="camera-btn-svg" width="16" height="16">
-            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#camera"></use>
-          </svg>
-        </a>
-      </li>
-      <li class="header-burger-btns-item">
-        <a class="burger-btn-link" href="#">
-          <svg class="burger-btn-svg" width="32" height="22">
-            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#burger"></use>
-          </svg>
-        </a>
-      </li>
-    </ul>
-  </div>
-  <a class="signup-btn" href="#sign_up">sign up</a>
+    </div>
+    <a class="signup-btn" href="#sign_up">sign up</a>
   </div>
 </header>
 
@@ -82,38 +90,62 @@
         <div class="hero-student">
           <ul class="hero-student-list">
             <li>
-              <img
-                class="hero-student-img"
-                src="../img/jpeg/hero/stud1-mob.jpg"
-                alt="student-photo"
-              />
+              <picture>
+                <source
+                  srcset="/Focus.Frame/assets/stud1-tablet-1-D5P24KUk.jpg 1x, /Focus.Frame/assets/stud1-tablet-CLdmOdCW.jpg 2x"
+                  media="(min-width:768px)"
+                />
+                <img
+                  class="hero-student-img"
+                  src="/Focus.Frame/assets/stud1-mob-DrCm9mkw.jpg"
+                  alt=""
+                  width="44"
+                  height="44"
+                />
+              </picture>
             </li>
             <li>
-              <img
-                class="hero-student-img"
-                src="../img/jpeg/hero/stud2-mob.jpg"
-                alt="student-photo"
-              />
+              <picture>
+                <source
+                  srcset="/Focus.Frame/assets/stud2-tablet-1-Bdhdbasb.jpg 1x, /Focus.Frame/assets/stud2-tablet-N7ag_xy4.jpg 2x"
+                  media="(min-width:768px)"
+                />
+                <img
+                  class="hero-student-img"
+                  src="data:image/jpeg;base64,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"
+                  alt=""
+                  width="44"
+                  height="44"
+                />
+              </picture>
             </li>
             <li>
-              <img
-                class="hero-student-img"
-                src="../img/jpeg/hero/stud3-mob.jpg"
-                alt="student-photo"
-              />
+              <picture>
+                <source
+                  srcset="/Focus.Frame/assets/stud3-tablet-1-RMNSMgza.jpg 1x, /Focus.Frame/assets/stud3-tablet-CkATKCPD.jpg 2x"
+                  media="(min-width:768px)"
+                />
+                <img
+                  class="hero-student-img"
+                  src="/Focus.Frame/assets/stud3-mob-g5j0i79A.jpg"
+                  alt=""
+                  width="44"
+                  height="44"
+                />
+              </picture>
             </li>
           </ul>
           <div class="hero-happy-student">
             <p class="hero-happy-student-text">Our happy students</p>
             <svg class="hero-happy-student-svg" width="18" height="9">
-              <use href="../img/sprite.svg#arrow-stroke"></use>
+              <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#arrow-stroke"></use>
             </svg>
           </div>
         </div>
         <div class="hero-reviews-section">
           <div class="hero-reviews-star">
             <svg class="hero-reviews-star-svg" width="20" height="20">
-              <use href="../img/sprite.svg#star"></use>
+              <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
             </svg>
           </div>
           <ul class="hero-reviews-content">
@@ -125,130 +157,515 @@
     </div>
 
     <picture>
-          <source
-            srcset="../img/jpeg/hero/hero-desktop@2x.png 2x, ../img/jpeg/hero/hero-desktop.png 1x"
-            media="(min-width:1280px)"
-          />
-          <source
-            srcset="../img/jpeg/hero/hero-tablet@2x.png 2x, ../img/jpeg/hero/hero-tablet.png 1x"
-            media="(min-width:768px)"
-          />
-          <img
-            srcset="../img/jpeg/hero/hero-mob@2x.png 2x"
-            src="../img/jpeg/hero/hero-mob.png"
-            alt="camera"
-            width="259px"
-            height="314px"
-            class="hero-img"
-            loading="lazy"
-          />
-        </picture>
-    
+      <source
+        srcset="/Focus.Frame/assets/hero-desktop-BduuCjy1.png 1x, /Focus.Frame/assets/hero-desktop@2x-Gui7UPH5.png 2x"
+        media="(min-width:1280px)"
+      />
+      <source
+        srcset="/Focus.Frame/assets/hero-tablet-CI2nwYkP.png 1x, /Focus.Frame/assets/hero-tablet@2x-MzLEX8cX.png 2x"
+        media="(min-width:768px)"
+      />
+      <img
+        class="hero-img"
+        src="/Focus.Frame/assets/hero-mob-_VtCc5Yy.png"
+        srcset="/Focus.Frame/assets/hero-mob@2x-DXtwRwUi.png 2x"
+        alt="Photographer holding a camera"
+        width="259"
+        height="314"
+        fetchpriority="high"
+      />
+    </picture>
   </div>
 </section>
 
-      <section class="running-line">
-  <div class="running-wrapper">
-    <div class="running-track">
-      <h2 class="running-line-title" aria-hidden="true">
-        <span class="running-color-title">Master</span> your photography
-        <span class="about-label-color-title">skills with us!</span>
-      </h2>
-      
+      <section
+  class="running-line"
+  aria-label="Master your photography skills with us!"
+>
+  <div class="running-track" aria-hidden="true">
+    <ul class="running-group">
+      <li class="running-item">
+        <span class="running-accent">Master</span> your photography
+        <span class="running-accent">skills with us!</span>
+      </li>
+      <li class="running-item">
+        <span class="running-accent">Master</span> your photography
+        <span class="running-accent">skills with us!</span>
+      </li>
+      <li class="running-item">
+        <span class="running-accent">Master</span> your photography
+        <span class="running-accent">skills with us!</span>
+      </li>
+    </ul>
+    <ul class="running-group">
+      <li class="running-item">
+        <span class="running-accent">Master</span> your photography
+        <span class="running-accent">skills with us!</span>
+      </li>
+      <li class="running-item">
+        <span class="running-accent">Master</span> your photography
+        <span class="running-accent">skills with us!</span>
+      </li>
+      <li class="running-item">
+        <span class="running-accent">Master</span> your photography
+        <span class="running-accent">skills with us!</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+      <section class="container about-us" id="about">
+  <h2 class="about-us-title">
+    About <span class="color-about-us-span">Us</span>
+  </h2>
+  <div class="about-us-wrapper">
+    <picture class="about-us-picture">
+      <source
+        srcset="/Focus.Frame/assets/about-desk-BleVPrpH.jpg 1x, /Focus.Frame/assets/about-desk@2x-BnI0H4hp.jpg 2x"
+        media="(min-width:1440px)"
+      />
+      <source
+        srcset="/Focus.Frame/assets/about-tablet-IF-EydKH.jpg 1x, /Focus.Frame/assets/about-tablet@2x-CtXZKsC2.jpg 2x"
+        media="(min-width:768px)"
+      />
+      <img
+        class="about-us-img"
+        src="/Focus.Frame/assets/about-mob-Dra0XKAa.jpg"
+        srcset="/Focus.Frame/assets/about-mob@2x-CuPx-XYT.jpg 2x"
+        alt="Camera with a zoom lens"
+        width="335"
+        height="209"
+        loading="lazy"
+      />
+    </picture>
+    <div class="about-us-content">
+      <p class="about-us-text">
+        Our photography school is designed to teach you everything you need to
+        know about this magical art. Regardless of your experience or skill
+        level, we offer a wide range of courses to suit your needs and
+        interests. Our teaching team consists of experienced photographers who
+        have many years of experience in this field. They strive not only to
+        share their knowledge, but also to inspire you to develop and express
+        your unique creativity.
+      </p>
+      <p class="about-us-text-second">
+        Our courses cover a wide range of topics, from the basics of photography
+        and equipment use to professional image processing and creating
+        impressive compositions. You will have the opportunity to learn the
+        technical aspects of photography, discover your own style and develop
+        your own visual language.
+      </p>
     </div>
   </div>
 </section>
 
-      <section class="container about-us">
-    <h2 class="about-us-title">About <span class="color-about-us-span">Us</span></h2>
-    <div class="about-us-wrapper">
-        <picture>
-          <source
-            srcset="../img/jpeg/about_us/about-desk@2x.jpg 2x, ../img/jpeg/about_us/about-desk.jpg 1x"
-            media="(min-width:1440px)"
-          />
-          <source
-            srcset="../img/jpeg/about_us/about-tablet@2x.jpg 2x, ../img/jpeg/about_us/about-tablet.jpg 1x"
-            media="(min-width:768px)"
-          />
-          <img
-            srcset="../img/jpeg/about_us/about-mob@2x.jpg 2x"
-            src="../img/jpeg/about_us/about-mob.jpg"
-            alt="camera"
-            width="335px"
-            height="209px"
-            class="about-us-img"
-            loading="lazy"
-          />
-        </picture>
-    <p class="about-us-text">Our photography school is designed to teach you everything you need to know about this magical art. Regardless of your experience or skill level, we offer a wide range of courses to suit your needs and interests. Our teaching team consists of experienced photographers who have many years of experience in this field. They strive not only to share their knowledge, but also to inspire you to develop and express your unique creativity.</p>
-    <p class="about-us-text-second">Our courses cover a wide range of topics, from the basics of photography and equipment use to professional image processing and creating impressive compositions. You will have the opportunity to learn the technical aspects of photography, discover your own style and develop your own visual language.</p>
-    </div>
-</section>
-      <section class="container">
-  <div class="courses-content">
-    <h2 class="courses-title">Our <span>Courses</span></h2>
+      <section class="container courses" id="courses">
+  <div class="courses-head">
+    <h2 class="courses-title">
+      Our <span class="courses-accent">Courses</span>
+    </h2>
     <p class="courses-text">
       At our photography school, we offer a variety of courses that cover all
       aspects of this fascinating art. Regardless of your experience or skill
       level, we have courses to suit your needs and goals.
     </p>
   </div>
-  <div class="courses-wrapper-cards-items">
-    <div class="courses-card-item">
-      <ul class="courses-list-content">
-        <li class="item-svg">
-          <svg class="item-icon-svg" width="20" height="20">
-            <use href="../img/sprite.svg#arrow-narrow-up-right"></use>
+
+  <ul class="courses-list">
+    <li class="course-card">
+      <div class="course-top">
+        <span class="course-number">01</span>
+        <a
+          class="course-arrow"
+          href="#sign_up"
+          aria-label="Sign up for Basics of photography"
+        >
+          <svg class="course-arrow-svg" width="20" height="20">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#arrow-narrow-up-right"></use>
           </svg>
-        </li>
-        <li class="item-number">01</li>
-        <li class="item-title">Basics of photography</li>
-        <li class="item-text">
-          During this course, you will be able to familiarize yourself with
-          different types of cameras, learn the basics of composition.
-        </li>
-      </ul>
-    </div>
-    <div class="courses-card-item">
-      <ul class="courses-list-content">
-        <li class="item-svg">
-          <svg class="item-icon-svg" width="20" height="20">
-            <use href="../img/sprite.svg#arrow-narrow-up-right"></use>
+        </a>
+      </div>
+      <h3 class="course-title">Basics of photography</h3>
+      <p class="course-text">
+        During this course, you will be able to familiarize yourself with
+        different types of cameras, learn the basics of composition.
+      </p>
+    </li>
+
+    <li class="course-card">
+      <div class="course-top">
+        <span class="course-number">02</span>
+        <a
+          class="course-arrow"
+          href="#sign_up"
+          aria-label="Sign up for Landscape photography"
+        >
+          <svg class="course-arrow-svg" width="20" height="20">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#arrow-narrow-up-right"></use>
           </svg>
-        </li>
-        <li class="item-number">02</li>
-        <li class="item-title">Landscape photography</li>
-        <li class="item-text">
-          In this course, you'll learn how to choose the right angles, frame landscapes, and create depth and perspective in your images.
-        </li>
-      </ul>
-    </div>
-    <div class="courses-card-item">
-      <ul class="courses-list-content">
-        <li class="item-svg">
-          <svg class="item-icon-svg" width="20" height="20">
-            <use href="../img/sprite.svg#arrow-narrow-up-right"></use>
+        </a>
+      </div>
+      <h3 class="course-title">Landscape photography</h3>
+      <p class="course-text">
+        In this course, you'll learn how to choose the right angles, frame
+        landscapes, and create depth and perspective in your images.
+      </p>
+    </li>
+
+    <li class="course-card">
+      <div class="course-top">
+        <span class="course-number">03</span>
+        <a
+          class="course-arrow"
+          href="#sign_up"
+          aria-label="Sign up for Portrait photography"
+        >
+          <svg class="course-arrow-svg" width="20" height="20">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#arrow-narrow-up-right"></use>
           </svg>
-        </li>
-        <li class="item-number">03</li>
-        <li class="item-title">Portrait photography</li>
-        <li class="item-text">
-          During this course, you will learn to choose the right lighting, reproduce the mood and expressions on the faces of the models.
-        </li>
-      </ul>
-    </div>
+        </a>
+      </div>
+      <h3 class="course-title">Portrait photography</h3>
+      <p class="course-text">
+        During this course, you will learn to choose the right lighting,
+        reproduce the mood and expressions on the faces of the models.
+      </p>
+    </li>
+  </ul>
+</section>
+
+      <section class="container mentors" id="mentors">
+  <h2 class="mentors-title">Our <span class="mentors-accent">Mentors</span></h2>
+
+  <ul class="mentors-list">
+    <li class="mentor">
+      <img
+        class="mentor-photo"
+        src="/Focus.Frame/assets/mentor1-desk-1-BOC2xv4k.jpg"
+        srcset="/Focus.Frame/assets/mentor1-desk-DM-hlPjp.jpg 2x"
+        alt="Portrait of Emilia Smith"
+        width="180"
+        height="180"
+        loading="lazy"
+      />
+      <h3 class="mentor-name">Emilia Smith</h3>
+      <p class="mentor-experience">1.5 years of experience</p>
+    </li>
+    <li class="mentor">
+      <img
+        class="mentor-photo"
+        src="/Focus.Frame/assets/mentor2-desk-1-Dr771_zd.jpg"
+        srcset="/Focus.Frame/assets/mentor2-desk-DiU8K2DQ.jpg 2x"
+        alt="Portrait of Alex Lebedev"
+        width="180"
+        height="180"
+        loading="lazy"
+      />
+      <h3 class="mentor-name">Alex Lebedev</h3>
+      <p class="mentor-experience">3.5 years of experience</p>
+    </li>
+    <li class="mentor">
+      <img
+        class="mentor-photo"
+        src="/Focus.Frame/assets/mentor3-desk-1-xo5rvErB.jpg"
+        srcset="/Focus.Frame/assets/mentor3-desk-D_wua3xq.jpg 2x"
+        alt="Portrait of Mia Dubrovska"
+        width="180"
+        height="180"
+        loading="lazy"
+      />
+      <h3 class="mentor-name">Mia Dubrovska</h3>
+      <p class="mentor-experience">2.0 years of experience</p>
+    </li>
+    <li class="mentor">
+      <img
+        class="mentor-photo"
+        src="/Focus.Frame/assets/mentor4-desk-1-BaKlOxFr.jpg"
+        srcset="/Focus.Frame/assets/mentor4-desk-Cy_FepNq.jpg 2x"
+        alt="Portrait of Eliot Kovalev"
+        width="180"
+        height="180"
+        loading="lazy"
+      />
+      <h3 class="mentor-name">Eliot Kovalev</h3>
+      <p class="mentor-experience">4.0 years of experience</p>
+    </li>
+  </ul>
+</section>
+
+      <section class="container signup" id="sign_up">
+  <div class="signup-content">
+    <h2 class="signup-title">Sign <span class="signup-accent">Up</span></h2>
+    <p class="signup-text">
+      Please use the form below to contact us. Enter your name, email, and
+      message and we'll get back to you shortly.
+    </p>
+
+    <form class="signup-form">
+      <label class="visually-hidden" for="signup-name">Name</label>
+      <input
+        class="signup-field"
+        id="signup-name"
+        type="text"
+        name="name"
+        placeholder="Enter your name"
+        autocomplete="name"
+        required
+      />
+
+      <label class="visually-hidden" for="signup-email">Email</label>
+      <input
+        class="signup-field"
+        id="signup-email"
+        type="email"
+        name="email"
+        placeholder="Enter your email"
+        autocomplete="email"
+        required
+      />
+
+      <label class="visually-hidden" for="signup-message">Message</label>
+      <textarea
+        class="signup-field signup-message"
+        id="signup-message"
+        name="message"
+        placeholder="Message"
+      ></textarea>
+
+      <button class="signup-submit" type="submit">Send</button>
+
+      <p class="signup-consent">
+        By clicking on “Send” button, you agree to our
+        <a class="signup-policy" href="#">Privacy Policy</a>, and allow
+        Focus.Frame to use this information for marketing purposes.
+      </p>
+    </form>
+  </div>
+
+  <div class="signup-art" aria-hidden="true">
+    <div class="signup-pill-dark"></div>
+    <img
+      class="signup-camera"
+      src="/Focus.Frame/assets/signup-camera-desk-DETS-Eok.png"
+      srcset="/Focus.Frame/assets/signup-camera-desk@2x-CWG1yVnP.png 2x"
+      alt=""
+      loading="lazy"
+    />
+    <div class="signup-pill-brown"></div>
+    <img
+      class="signup-lens"
+      src="/Focus.Frame/assets/signup-lense-desk-CAN9dZUs.png"
+      srcset="/Focus.Frame/assets/signup-lense-desk@2x-DVVytiv-.png 2x"
+      alt=""
+      loading="lazy"
+    />
   </div>
 </section>
 
-      
-      
-      
+      <section class="container reviews" id="reviews">
+  <h2 class="reviews-title">Reviews</h2>
+
+  <ul class="reviews-list" tabindex="0">
+    <li class="review">
+      <div class="review-head">
+        <img
+          class="review-photo"
+          src="/Focus.Frame/assets/rew-stud1-desk-1-BsVZAS7d.jpg"
+          srcset="/Focus.Frame/assets/rew-stud1-desk-BINGO7un.jpg 2x"
+          alt=""
+          width="56"
+          height="56"
+          loading="lazy"
+        />
+        <div class="review-author">
+          <h3 class="review-name">Abraham Baker</h3>
+          <p class="review-role">Student</p>
+        </div>
+        <div class="review-stars" role="img" aria-label="Rating: 4 out of 5">
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star review-star-empty">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+        </div>
+      </div>
+      <p class="review-text">
+        I am very pleased that I decided to enroll in photography school. The
+        teachers turned out to be very talented and experienced professionals
+        who share their knowledge and are dedicated to their work. I was able to
+        expand my skills and discover my own style.
+      </p>
+    </li>
+    <li class="review">
+      <div class="review-head">
+        <img
+          class="review-photo"
+          src="/Focus.Frame/assets/rew-stud2-desk-1-0EdFlazX.jpg"
+          srcset="/Focus.Frame/assets/rew-stud2-desk-CkUFJQeb.jpg 2x"
+          alt=""
+          width="56"
+          height="56"
+          loading="lazy"
+        />
+        <div class="review-author">
+          <h3 class="review-name">Amanda Lowery</h3>
+          <p class="review-role">Student</p>
+        </div>
+        <div class="review-stars" role="img" aria-label="Rating: 4 out of 5">
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+          <svg class="review-star review-star-empty">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#star"></use>
+          </svg>
+        </div>
+      </div>
+      <p class="review-text">
+        The courses at the photography school exceeded all my expectations. I
+        gained not only technical knowledge, but also inspiration and motivation
+        to reach new heights in my creativity. Hands-on classes and workshops
+        helped me understand different styles of photography.
+      </p>
+    </li>
+  </ul>
+</section>
+
     </main>
 
-    <footer class="footer">
-  <div class="container">
+    <dialog class="mobile-menu" id="mobile-menu" aria-label="Menu">
+  <div class="mobile-menu-inner">
+    <button class="mobile-menu-close" type="button" aria-label="Close menu">
+      <svg class="mobile-menu-close-icon" viewBox="0 0 32 32">
+        <path d="M7 7l18 18M25 7L7 25" />
+      </svg>
+    </button>
 
+    <nav aria-label="Mobile">
+      <ul class="mobile-menu-list">
+        <li><a class="mobile-menu-link" href="#about">About us</a></li>
+        <li><a class="mobile-menu-link" href="#courses">Our courses</a></li>
+        <li><a class="mobile-menu-link" href="#mentors">Our mentors</a></li>
+        <li><a class="mobile-menu-link" href="#reviews">Reviews</a></li>
+        <li><a class="mobile-menu-link" href="#contacts">Contacts</a></li>
+      </ul>
+    </nav>
+
+    <picture class="mobile-menu-picture">
+      <source
+        srcset="./img/jpeg/menu/menu-tablet.jpg 1x, ./img/jpeg/menu/menu-tablet@2x.jpg 2x"
+        media="(min-width:768px)"
+      />
+      <img
+        class="mobile-menu-img"
+        src="./img/jpeg/menu/menu-mob.jpg"
+        srcset="./img/jpeg/menu/menu-mob@2x.jpg 2x"
+        alt=""
+        width="218"
+        height="329"
+        loading="lazy"
+      />
+    </picture>
+  </div>
+</dialog>
+
+
+    <footer class="footer" id="contacts">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="footer-logo" href="./" aria-label="Focus.Frame, home">
+          <svg class="footer-logo-icon">
+            <use href="/Focus.Frame/assets/sprite-DoblLE1j.svg#logo"></use>
+          </svg>
+        </a>
+        <address class="footer-address">
+          <a class="footer-link" href="tel:+971501591180">+971 50 159 1180</a>
+          <p>Dubai, UAE</p>
+        </address>
+      </div>
+
+      <div class="footer-navs">
+        <ul class="footer-list">
+          <li>
+            <a
+              class="footer-link"
+              href="https://www.instagram.com/mrkorzun"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram</a
+            >
+          </li>
+          <li>
+            <a
+              class="footer-link"
+              href="https://github.com/mrkorzun"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+          </li>
+          <li>
+            <a
+              class="footer-link"
+              href="https://www.linkedin.com/in/mrkorzun"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+          </li>
+        </ul>
+        <nav aria-label="Footer">
+          <ul class="footer-list">
+            <li><a class="footer-link" href="#about">About us</a></li>
+            <li><a class="footer-link" href="#courses">Our courses</a></li>
+            <li><a class="footer-link" href="#mentors">Our mentors</a></li>
+            <li><a class="footer-link" href="#reviews">Reviews</a></li>
+            <li><a class="footer-link" href="#contacts">Contacts</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <form class="footer-form">
+        <label class="visually-hidden" for="footer-email">Email</label>
+        <input
+          class="footer-input"
+          id="footer-email"
+          type="email"
+          name="email"
+          placeholder="Enter your email"
+          autocomplete="email"
+          required
+        />
+        <button class="footer-submit" type="submit">Go</button>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <ul>
+        <li><a class="footer-link" href="#">Privacy Policy</a></li>
+        <li><a class="footer-link" href="#">Public Offering Agreement</a></li>
+      </ul>
+      <p class="footer-copy">2026 Focus Frame<br />© All rights reserved</p>
+    </div>
   </div>
 </footer>
 
