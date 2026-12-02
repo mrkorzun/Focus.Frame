@@ -9,6 +9,7 @@
 @import url('./base.css');
 @import url('./container.css');
 @import url('./grid-lines.css');
+@import url('./menu.css');
 
 /* Sections style */
 @import url('./header.css');
