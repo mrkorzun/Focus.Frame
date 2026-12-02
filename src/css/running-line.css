@@ -1,50 +1,69 @@
-.running-wrapper {
-    margin-bottom: 80px;
+.running-line {
+  margin-bottom: 80px;
+  overflow: hidden;
+  white-space: nowrap;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background-color: var(--black);
 
-    width: 100%;
-    /* height: 100%; */
-    overflow: hidden;
-    white-space: nowrap;
+  @media only screen and (min-width: 768px) {
+    margin-bottom: 100px;
+  }
 
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-    background-color: var(--black);
+  @media only screen and (min-width: 1280px) {
+    margin-bottom: 150px;
+  }
 }
 
 .running-track {
-  display: flex; /* Выстраивает оба заголовка в ряд */
-  width: max-content; /* Ширина по содержимому */
-  animation: fly-pass 15s linear infinite; /* Запускаем анимацию */
-    gap: 100px;
-}
-
-@keyframes fly-pass {
-    0% {
-        transform: translateX(100vw); /* Начинаем полностью справа за экраном */
-    }
-    100% {
-        transform: translateX(-100%); /* Уходим полностью влево за экран */
-    }
-}
-
-.running-line-title {
-    padding: 24px 0;
-  font-weight: 400;
-  font-size: 28px;
-  text-align: center;
-  text-transform: uppercase;
-  color: var(--white);
+  display: flex;
+  width: max-content;
+  animation: running-line 15s linear infinite;
 
   @media only screen and (min-width: 768px) {
-    font-size: 40px;
-    line-height: 1.25;
+    animation-duration: 24s;
   }
+
   @media only screen and (min-width: 1280px) {
-    font-size: 59px;
-    line-height: 1.1;
+    animation-duration: 30s;
   }
 }
 
-.running-color-title {
+.running-group {
+  display: flex;
+}
+
+.running-item {
+  padding: 19px 40px 19px 0; /* с рамками высота 72 */
+  font-size: 28px;
+  line-height: 32px;
+  text-transform: uppercase;
+
+  @media only screen and (min-width: 768px) {
+    padding: 23px 60px 23px 0; /* 98 */
+    font-size: 40px;
+    line-height: 50px;
+  }
+
+  @media only screen and (min-width: 1280px) {
+    padding: 23px 100px 23px 0; /* 112 */
+    font-size: 59px;
+    line-height: 64px;
+  }
+}
+
+.running-accent {
   color: var(--brown);
+}
+
+@keyframes running-line {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .running-track {
+    animation: none;
+  }
 }
